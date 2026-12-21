@@ -74,9 +74,8 @@ files together.
   - `accessibility` (WCAG 2.2 audits, from `addyosmani/web-quality-skills`)
     and `vitest` (from `antfu/skills`).
 
-  The vendored ones are pinned by `skills-lock.json` and refreshed with
-  `npx skills update`; all their upstreams are MIT. Install new ones with
-  `npx skills add <repo> --skill <name> -a claude-code --copy`, then move the
-  directory into `.agents/skills/` and symlink it back into `.claude/skills/`
-  — `--copy` matters, since the CLI otherwise links to a cache outside the
-  repo and clones would get a dangling link.
+  The vendored ones are pinned by `skills-lock.json`; all their upstreams are
+  MIT. Adding or updating one fetches third-party code, so it is the owner's
+  call: do not run `npx skills` yourself. A new skill lands as a real copy in
+  `.agents/skills/` with a symlink in `.claude/skills/`, never as a link to a
+  cache outside the repo (clones would get a dangling link).
