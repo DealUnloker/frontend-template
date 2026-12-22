@@ -133,7 +133,7 @@ linter preset with the a11y rules on (`biome.json`). `pnpm lint` formats.
   tailwind-merge) for class composition. `src/shared/lib/utils.ts` re-exports
   `cn()`, because shadcn components import it from there.
 
-To add a shadcn component: `pnpx shadcn@latest add <component>`
+To add a shadcn component: `pnpm exec shadcn add <component>`
 
 ## Data fetching
 
